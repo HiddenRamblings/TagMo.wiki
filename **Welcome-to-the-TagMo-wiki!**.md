@@ -1,5 +1,3 @@
-# **Welcome to the TagMo wiki!**
-
 
 ## What is Tagmo?
 
