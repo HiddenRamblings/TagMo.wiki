@@ -1,5 +1,3 @@
-## Instructions:
-
 ### Setup:
 
 * Download the latest version of Tagmo here on Github
