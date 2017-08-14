@@ -1,5 +1,5 @@
 
-## What is Tagmo?
+# What is Tagmo?
 
 TagMo is an Android app which allows cloning Amiibos using blank NTAG215 NFC tags. It was created as a result of the ["DIY Amiibo cards"](https://gbatemp.net/threads/diy-amiibo-cards.406978/) thread on GBAtemp.
 
@@ -26,18 +26,18 @@ TagMo is an Android app which allows cloning Amiibos using blank NTAG215 NFC tag
 * Amiibo dumps or real Amiibos which you can copy. (Don't ask me for these)
 
 
-## Instructions:
+# Instructions:
 
 Instructions for beginners and newcomers are on [this page](https://github.com/HiddenRamblings/TagMo/wiki/Instructions) of the wiki.
 
-## Found a bug?
+# Found a bug?
 
 Open an issue thread on this Github project and describe your problem as detailed as possible.
 Also include a Logcat: Try to make your found bug happen again in the app and then use "Dump Logcat" in the apps menu (three dots). This will save a tagmo_logcat.txt file in the tagmo folder which you can include in your bug report.
 If you follow this steps in your bug report it will be very easy for the developers to solve your problem.
 
 
-## Credits
+# Credits
 
 This app is a result of work by many others. Thanks go out to (In alphabetical order):
 
