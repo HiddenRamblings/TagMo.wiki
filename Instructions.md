@@ -1,4 +1,4 @@
-### Setup:
+## Setup:
 
 * Download the latest version of Tagmo here on Github
 * Install the app on the phone as usual. (You might have to give your phone the permission to install apps from other sources then the Google Play Store. [Here is a more detailed instruction for that](https://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/))
