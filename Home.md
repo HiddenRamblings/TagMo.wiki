@@ -10,6 +10,7 @@ TagMo is an Android app which allows cloning Amiibos using blank NTAG215 NFC tag
 * Save data of a tag to a file and restore it to the same or different Amiibo/Clone provided they are of the same character/game/series
 * Edit some parameters of a SSB (Super Smash Bros.) type amiibo allowing you to change special effects, stats etc.
 * Share Amiibo dumps quickly between phones via QR-codes
+* (alpha) Use rewriteable PowerTags
 
 
 
