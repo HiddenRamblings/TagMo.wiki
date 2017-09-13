@@ -9,26 +9,7 @@ TagMo is an Android app which allows cloning Amiibos using blank NTAG215 NFC tag
 * Write dump files from legitimate Amiibos into an NTAG215 tag in a way that WiiU/3DS/Switch devices will consider to be a legitimate Amiibo with the same functionality.
 * Save data of a tag to a file and restore it to the same or different Amiibo/Clone provided they are of the same character/game/series
 * Edit some parameters of a SSB (Super Smash Bros.) type amiibo allowing you to change special effects, stats etc.
-* (beta) share Amiibo dumps quickly between phones via QR-codes
-
-## Limitations:
-
-* Only android phones are supported.
-* Only NTAG215 tags can be used to clone Amiibos. no other type (eg: NTAG216/NTAG213) are supported.
-* You will require the key files used in the Amiibo encryption. Please don't PM me about them as I am unable to share them. But Google might be so friendly and help you out.
-* Once you write an NFC tag, it is effectively **permanent**. Once the tag is written there is no way to rewrite it, because some bytes of the NTag215 have to be locked when writting.
-
-## Requirements:
-
-* Amiibo Key Files. (See limitations/Don't ask me for these)
-* Some blank NTAG 215 tags (Ebay/Aliexpress)
-* Android phone with NFC
-* Amiibo dumps or real Amiibos which you can copy. (Don't ask me for these)
-
-
-# Instructions:
-
-Instructions for beginners and newcomers are on [this page](https://github.com/HiddenRamblings/TagMo/wiki/Instructions) of the wiki.
+* Share Amiibo dumps quickly between phones via QR-codes
 
 # Found a bug?
 
