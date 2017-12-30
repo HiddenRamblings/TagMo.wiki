@@ -1,1 +1,0 @@
-Instructions and several other information can be seen on the other pages of this wiki.
