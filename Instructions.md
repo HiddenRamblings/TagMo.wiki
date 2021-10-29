@@ -17,7 +17,6 @@
 * Bin files are saved to "TagMo Backups" in the selected root folder
 
 ## Sharing Amiibo via QR-codes:
-
 * Loading and Creating QR codes requires [this app](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en_GB)
 * Select or scan the desired Amiibo
 * Use "Show QR Code" to generate a QR code containing the Amiibo data
