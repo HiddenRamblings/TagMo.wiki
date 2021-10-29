@@ -1,13 +1,12 @@
-## Limitations:
+# Limitations:
+* Only NTAG215 tags can be used to clone Amiibo. No other type (eg: NTAG216/NTAG213) are supported.
+* You will require the key files used in Amiibo encryption. Keys cannot be shared for legal reasons.
+* Once you write an NFC card, it is effectively permanent.  Rewriting will break Amiibo recognition.
+* **This means that writing to cards can not replace N2 Elite or other Amiibo emulator devices**
+* Only Android phones with NFC capabilities are supported.
 
-* Only android phones are supported.
-* Only NTAG215 tags can be used to clone Amiibos. no other type (eg: NTAG216/NTAG213) are supported.
-* You will require the key files used in the Amiibo encryption. Please don't PM me about them as I am unable to share them. But Google might be so friendly and help you out.
-* Once you write an NFC tag, it is effectively **permanent**. Once the tag is written there is no way to rewrite it, because some bytes of the NTag215 have to be locked when writting.
-
-## Requirements:
-
-* Amiibo Key Files. (See limitations/Don't ask me for these)
-* Some blank NTAG 215 tags (Ebay/Aliexpress)
-* Android phone with NFC
-* Amiibo dumps or real Amiibos which you can copy. (Don't ask me for these)
+# Requirements:
+* Amiibo Key Files. (These cannot be shared for legal reasons. See limitations)
+* Blank NTAG 215 tags, Power Tags, or Amiiqo / N2 Elite (Ebay / Aliexpress / Amazon)
+* Android phone with NFC (Tested on various Samsung, Asus, and Nexus devices)
+* Previous Amiibo backups or Amiibo. (Again, these cannot be shared for legal reasons)
