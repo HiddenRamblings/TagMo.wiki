@@ -1,5 +1,4 @@
 # Submitting Issues:
-
 * master and experimental contain the latest features, but some may be incomplete. 
     * Please make sure to allow 24 hours before reporting changes.
     * The exception is a fatal issue (TagMo becomes unusable).
