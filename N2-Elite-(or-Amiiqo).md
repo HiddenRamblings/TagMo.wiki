@@ -27,13 +27,6 @@ Only an N2 Elite or Amiiqo is needed for TagMo. No USB reader device is not requ
 * Scan the N2 Elite to retrieve Amiibo
 * Set the desired file name and click save
 
-## Wiping Amiibo from bank
-* Scan the N2 Elite to open the specialized browser
-* Select the bank to wipe
-* Click the three dot (context) menu
-    * Select "Wipe Bank Data" in the dropdown
-* Scan the N2 Elite to commit changes
-
 ## Writing Amiibo to single bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to write the new Amiibo
@@ -41,6 +34,13 @@ Only an N2 Elite or Amiiqo is needed for TagMo. No USB reader device is not requ
 * Click the replace button on the Amiibo preview
 * Select the desired Amiibo from the list
 * Scan the N2 Elite to write
+
+## Wiping Amiibo from bank
+* Scan the N2 Elite to open the specialized browser
+* Select the bank to wipe
+* Click the three dot (context) menu
+    * Select "Wipe Bank Data" in the dropdown
+* Scan the N2 Elite to commit changes
 
 ## Setting the bank count
 * Scan the N2 Elite to open the specialized browser
