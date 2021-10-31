@@ -16,7 +16,7 @@
 * Click "Save" and follow the prompts to input a name and save
 * Bin files are saved to "TagMo Backups" in the selected root folder
 
-## Sharing Amiibo via QR-codes:
+## Sharing Amiibo via QR-codes
 * Loading and Creating QR codes requires [this app](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en_GB)
 * Select or scan the desired Amiibo
 * Use "Show QR Code" to generate a QR code containing the Amiibo data
@@ -25,7 +25,7 @@
 ## Writing to Power Tag
 * Please see the [Power Tag (PowerSaves) Wiki](<https://github.com/HiddenRamblings/TagMo/wiki/Power-Tag-(PowerSaves)>) for setup and usage instructions
 
-## Editing Super Smash Bros (SSB) / Wolf Link / Custom data  
+## Editing Super Smash Bros / Wolf Link / Custom data  
 * Click the pink NFC icon to scan or select an Amiibo from the browser.
     * Make sure SSB Amiibo were once used in Super Smash Bros.
 * Click the three dot button and select the "Edit Properties" option
