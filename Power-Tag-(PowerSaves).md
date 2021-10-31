@@ -1,5 +1,7 @@
 ## __Disclaimer: Power Tag support is EXPERIMENTAL__ 
-__Using third-party applications with Power Tags may damage your Power Tag or PowerSaves device. We take no responsibility for any damage__
+__Using third-party applications with Power Tags may damage your Power Tag or PowerSaves device.__
+
+__We take no responsibility for any damage__
 ***
 
 New versions of TagMo (version 2.6+) support using Datel "Power Tag" tokens as rewritable NFC tokens. This allows you use the same tag to represent entirely different Amiibo by overwriting the existing data on them (Similar to an N2 Elite device).
