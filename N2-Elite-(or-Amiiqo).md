@@ -1,0 +1,32 @@
+## __Disclaimer: N2 Elite support is EXPERIMENTAL__ 
+__Using third-party applications with an N2 Elite may damage your N2 Elite device. We take no responsibility for any damage__
+***
+
+New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices. This allows you use the same tag to store up to 200 different Amiibo.
+
+Only an N2 Elite or Amiiqo is needed for TagMo. No USB reader device is not required.
+
+## Setup
+* Enable N2 Elite support in TagMo settings
+* Select the scan (pink NFC) button in the bottom right
+* Scan the N2 Elite to open the specialized browser
+    * The pull up window has hardware options
+    * Selecting a bank provides bank options
+
+## Writing Amiibo to single bank
+* Scan the N2 Elite to open the specialized browser
+* Select the bank to write the new Amiibo
+    * If it is a <Blank Bank>, skip the next step
+* Click the replace button on the Amiibo preview
+* Select the desired Amiibo from the list
+* Scan the N2 Elite to write
+
+## Writing Amiibo to all banks
+* Open the sliding menu at the bottom
+* Click the "Write X Banks to N2 Elite" button
+* Select the desired Amiibo from the list
+* Follow the prompts and scan the N2 Elite
+* Wait for writing to finish (may take a while)
+
+
+If you run into any difficulties please open a bug report with a Logcat dump.
