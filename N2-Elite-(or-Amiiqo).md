@@ -1,5 +1,7 @@
 ## __Disclaimer: N2 Elite support is EXPERIMENTAL__ 
-__Using third-party applications with an N2 Elite may damage your N2 Elite device. We take no responsibility for any damage__
+__Using third-party applications with an N2 Elite may damage your N2 Elite device.__
+
+__We take no responsibility for any damage.__
 ***
 
 New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices. This allows you use the same tag to store up to 200 different Amiibo.
