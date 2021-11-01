@@ -4,9 +4,9 @@ __Using third-party applications with an N2 Elite may damage your N2 Elite devic
 __We take no responsibility for any damage.__
 ***
 
-New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices. This allows you use the same tag to store up to 200 different Amiibo.
+New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices. This allows you to use a single tag device to store up to 200 different Amiibo.
 
-Only an N2 Elite or Amiiqo is needed for TagMo. No USB reader device is not required.
+Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader / writer is required.
 
 ## Setup
 * Enable N2 Elite support in TagMo settings
