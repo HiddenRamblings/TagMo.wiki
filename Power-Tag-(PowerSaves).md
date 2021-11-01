@@ -6,7 +6,7 @@ __We take no responsibility for any damage__
 
 New versions of TagMo (version 2.6+) support using Datel "Power Tag" tokens as rewritable NFC tokens. This allows you use the same tag as entirely different Amiibo by overwriting the existing data (Similar to an N2 Elite device).
 
-Only Power Tag tokens are needed for use with TagMo. A PowerSaves USB reader / writer is not required for Amiibo, but is required to reset a previously used Power Tag. Power Tags can be bought for less than $10 each.
+Only Power Tag tokens are needed for use with TagMo. A PowerSaves USB reader / writer is not required for Amiibo, but is required to reset a Power Tag previously used with PowerSaves. Power Tags are less than $10 each.
 
 ## Setup
 ### New Power Tag
