@@ -28,4 +28,4 @@ Only Power Tag tokens are needed for use with TagMo. A PowerSaves USB reader / w
 
 There are rumors that the Power Tag will expire after a certain number of writes to them. We are not responsible for any loss as a result of using TagMo.
 
-If you run into any difficulties please open a bug report with a Logcat dump.
+If you run into any difficulties, please include a Logcat.
