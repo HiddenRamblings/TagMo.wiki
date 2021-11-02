@@ -62,4 +62,4 @@ Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader 
 * Wait for writing to finish (may take a while
 
 
-If you run into any difficulties please open a bug report with a Logcat dump.
+If you run into any difficulties please open a bug report with a Logcat.
