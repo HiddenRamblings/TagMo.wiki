@@ -1,5 +1,5 @@
 ## __Disclaimer: N2 Elite support is EXPERIMENTAL__ 
-__Using third-party applications with an N2 Elite may damage your N2 Elite device.__
+__Using third-party applications with an N2 Elite may damage your device.__
 
 __We take no responsibility for any damage.__
 ***
