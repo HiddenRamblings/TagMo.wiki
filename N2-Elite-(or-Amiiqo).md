@@ -32,7 +32,7 @@ Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader 
 ## Writing Amiibo to single bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to write the new Amiibo
-    * If it is a \<Blank Bank\>, skip the next step
+    * If selecting a \<Blank Bank\>, skip replace
 * Click the replace button on the Amiibo preview
 * Select the desired Amiibo from the list
 * Scan the N2 Elite to write
@@ -53,10 +53,11 @@ Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader 
 
 ## Writing Amiibo to all banks
 * Open the sliding menu at the bottom
-* OPTIONAL: Select a new bank count
-    * Resets the active bank to 1 upon write
+* OPTIONAL: Select a new bank count from the picker
+    * Sets active bank to 1 when higher than count
 * Click the "Write X Banks to N2 Elite" button
 * Select the desired Amiibo from the list
+    * Click a second time to remove from list
 * Follow the prompts and scan the N2 Elite
 * Wait for writing to finish (may take a while
 
