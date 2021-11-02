@@ -53,8 +53,8 @@ Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader 
 
 ## Writing Amiibo to all banks
 * Open the sliding menu at the bottom
-* OPTIONAL: Select a new bank count from the picker
-    * Sets active bank to 1 when higher than count
+* OPTIONAL: Select a new bank count with picker
+    * Sets active bank to 1 when outside count
 * Click the "Write X Banks to N2 Elite" button
 * Select the desired Amiibo from the list
     * Click a second time to remove from list
