@@ -1,8 +1,10 @@
 ## Downloading TagMo
-* Releases are separated and tagged for the [master](https://github.com/HiddenRamblings/TagMo/releases/tag/master) and [experimental](https://github.com/HiddenRamblings/TagMo/releases/tag/experimental) branch builds.
-* Each release is labeled with the hashtag for the last commit included in the build.
-* Releases from either branch can be installed over each other without uninstalling. 
-* Please update before posting issues and include the branch or hash in the report.
+[https://github.com/HiddenRamblings/TagMo/releases](https://github.com/HiddenRamblings/TagMo/releases)
+
+* Releases are separated and tagged for [master](https://github.com/HiddenRamblings/TagMo/releases/tag/master) and [experimental](https://github.com/HiddenRamblings/TagMo/releases/tag/experimental) branches.
+* Each release is labeled with the hashtag for the latest commit included.
+* Releases from either branch can be installed without uninstalling first.
+* Please update before posting issues and include the branch in reports.
 
 ## Cloning / Writing Amiibo 
 * Install TagMo on the phone and enable NFC, if necessary
