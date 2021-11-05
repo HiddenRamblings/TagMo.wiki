@@ -6,13 +6,13 @@
 * Releases from either branch can be installed without uninstalling first.
 * Please update before posting issues and include the branch in reports.
 
-## Cloning / Writing Amiibo 
+## Cloning / Writing Amiibo
 * Install TagMo on the phone and enable NFC, if necessary
 * If this is the first time you run the app. Use the Settings -> Import Keys option to load the key file(s)
 * Allow TagMo to scan for Amiibo files and click one or press the pink tag icon in the bottom right to scan an Amiibo
 * Click "Write" and place the phone over a blank NTAG215 tag to write the data and create an Amiibo from it
 
-## Saving Amiibo data to file 
+## Saving Amiibo to bin file
 * Click the pink NFC icon in the bottom right of the main browser
 * Scan the Amiibo and wait for the preview window to appear
 * Click "Save" and follow the prompts to input a name and save
@@ -24,10 +24,7 @@
 * Use "Show QR Code" to generate a QR code containing the Amiibo data
 * Use "Scan QR Code" to scan a QR code containing Amiibo data to load
 
-## Writing to Power Tag
-* Please see the [Power Tag (PowerSaves) Wiki](<https://github.com/HiddenRamblings/TagMo/wiki/Power-Tag-(PowerSaves)>) for setup and usage instructions
-
-## Editing Super Smash Bros / Wolf Link / Custom data  
+## Editing Amiibo Properties
 * Click the pink NFC icon to scan or select an Amiibo from the browser.
     * Make sure SSB Amiibo were once used in Super Smash Bros.
 * Click the three dot button and select the "Edit Properties" option
