@@ -2,7 +2,7 @@
 * Releases are separated and tagged for the [master](https://github.com/HiddenRamblings/TagMo/releases/tag/master) and [experimental](https://github.com/HiddenRamblings/TagMo/releases/tag/experimental) branch builds.
 * Each release is labeled with the hashtag for the last commit included in the build.
 * Releases from either branch can be installed over each other without uninstalling. 
-* Please update before posting issues and include the branch or hash in the resport.
+* Please update before posting issues and include the branch or hash in the report.
 
 ## Cloning / Writing Amiibo 
 * Install TagMo on the phone and enable NFC, if necessary
