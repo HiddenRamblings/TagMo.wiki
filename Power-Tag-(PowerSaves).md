@@ -8,6 +8,8 @@ New versions of TagMo (version 2.6+) support using Datel "Power Tag" tokens as r
 
 Only Power Tag tokens are needed for use with TagMo. A PowerSaves USB reader / writer is not required for Amiibo, but is necessary to reset Power Tags previously used with PowerSaves.
 
+This section will only cover features special to the Power Tag hardware. See [Instructions](https://github.com/HiddenRamblings/TagMo/wiki/Instructions)
+
 ## Setup
 ### New Power Tag
 * Enable Power Tag support in TagMo settings

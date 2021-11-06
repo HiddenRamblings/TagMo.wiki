@@ -16,7 +16,7 @@
 * Click the pink NFC icon in the bottom right of the main browser
 * Scan the Amiibo and wait for the preview window to appear
 * Click "Save" and follow the prompts to input a name and save
-* Bin files are saved to "TagMo Backups" in the selected root folder
+* Bin files are saved to "TagMo Backups" in the browser folder
 
 ## Sharing Amiibo via QR-codes
 * Loading and Creating QR codes requires [this app](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en_GB)

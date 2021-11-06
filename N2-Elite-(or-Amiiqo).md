@@ -8,6 +8,8 @@ New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices
 
 Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader / writer is required.
 
+This section will only cover features special to the N2 Elite hardware. See [Instructions](https://github.com/HiddenRamblings/TagMo/wiki/Instructions)
+
 ## Setup
 * Enable N2 Elite support in TagMo settings
 * Select the scan (pink NFC) button in the bottom right
@@ -29,7 +31,7 @@ Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader 
 * Scan the N2 Elite to retrieve Amiibo
 * Set the desired file name and click save
 
-## Writing Amiibo to single bank
+## Switching Amiibo in bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to write the new Amiibo
     * If selecting a \<Blank Bank\>, skip replace
@@ -40,8 +42,7 @@ Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader 
 ## Wiping Amiibo from bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to wipe
-* Click the three dot (context) menu
-    * Select "Wipe Bank Data" in the dropdown
+* Click the delete button on the Amiibo preview
 * Scan the N2 Elite to commit changes
 
 ## Setting the bank count
