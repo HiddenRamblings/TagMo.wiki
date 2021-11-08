@@ -31,12 +31,12 @@ This app is a result of work by many others. Thanks go out to (In alphabetical o
 * azsde - Bug fixes / maintenance
 * Bombastisch - Support and motivation
 * brunomarchand - Change AmiiboAPI to https and upgrade to cmake
-* Catflap62 - Donating N2 Elite device
 * FinalDoom - Bug fixes / maintenance
 * H3llK33p3r - Images for browser and main screen
+* hax0karti - Amiibo Generator For Wumiibo
 * javiMaD - Encryption algorithm help
 * Kidel - Bug Fixes
-* N3evin - AmiiboAPI data
+* N3evin - AmiiboAPI
 * NevetsTheSteve - Compatibility layer for Xperia phones
 * North101 - File browser, extended Amiibo info, QR code, general cleanup
 * masterchan-777 - Bug fixes / maintenance
