@@ -1,3 +1,9 @@
+## Generating Blank Amiibo
+* Click the extended menu (three dots) from the main browser
+* Click on the "Collect Amiibo" menu option toward the bottom
+* Click the desired Amiibo or wait for the bulk download link
+* Wait for the browser to refresh and select newly added items
+
 ## Cloning / Writing Amiibo
 * Install TagMo on the phone and enable NFC, if necessary
 * If this is the first time you run the app. Use the Settings -> Import Keys option to load the key file(s)
