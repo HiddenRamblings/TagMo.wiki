@@ -1,6 +1,6 @@
 ## Generating Blank Amiibo
 * Click the extended menu (three dots) from the main browser
-* Click on the "Collect Amiibo" menu option toward the bottom
+* Click on the "Build Wumiibo" menu option toward the bottom
 * Click the desired Amiibo or wait for the bulk download link
 * Wait for the browser to refresh and select newly added items
 
