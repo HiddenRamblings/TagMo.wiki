@@ -4,11 +4,17 @@
 * Click the desired Amiibo or wait for the bulk download link
 * Wait for the browser to refresh and select newly added items
 
-## Cloning / Writing Amiibo
+## Cloning a Retail Amiibo
 * Install TagMo on the phone and enable NFC, if necessary
-* If this is the first time you run the app. Use the Settings -> Import Keys option to load the key file(s)
-* Allow TagMo to scan for Amiibo files and click one or press the pink tag icon in the bottom right to scan an Amiibo
-* Click "Write" and place the phone over a blank NTAG215 tag to write the data and create an Amiibo from it
+* If this is the first time you run the app, make sure to load your key(s)
+* Press the pink tag icon in the bottom right to scan an Amiibo
+* Click "Write" and place the phone over a blank NTAG215 tag to write
+
+## Writing an Amiibo bin
+* Install TagMo on the phone and enable NFC, if necessary
+* If this is the first time you run the app, make sure to load your key(s)
+* Allow TagMo to scan for Amiibo files and click one from the list
+* Click "Write" and place the phone over a blank NTAG215 tag to write
 
 ## Saving Amiibo to bin file
 * Click the pink NFC icon in the bottom right of the main browser
