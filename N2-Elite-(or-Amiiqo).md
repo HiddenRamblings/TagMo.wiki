@@ -4,7 +4,7 @@ __Using third-party applications may damage your device.__
 __We take no responsibility for any damage.__
 ***
 
-New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices. This allows you to use a single tag device to store up to 200 different Amiibo.
+New versions of TagMo (version 2.7.5+) support using N2 Elite and Amiiqo devices. This allows you to use a single tag device to store up to 200 different amiibo™.
 
 Only an N2 Elite or Amiiqo is needed for use with TagMo. No external USB reader / writer is required.
 
@@ -20,29 +20,29 @@ This section will only cover features special to the N2 Elite hardware. See [Ins
 ## Selecting an active bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to become active
-* Click the activate button on the Amiibo preview
+* Click the activate button on the amiibo™ preview
 * Scan the N2 Elite to commit changes
 
-## Backing up Amiibo from bank
+## Backing up amiibo™ from bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to backup
 * Click the three dot (context) menu
-    * Select "Amiibo Backup" in the dropdown
-* Scan the N2 Elite to retrieve Amiibo
+    * Select "Cache amiibo™" in the dropdown
+* Scan the N2 Elite to retrieve amiibo™
 * Set the desired file name and click save
 
-## Switching Amiibo in bank
+## Switching amiibo™ in bank
 * Scan the N2 Elite to open the specialized browser
-* Select the bank to write the new Amiibo
+* Select the bank to write the new amiibo™
     * If selecting a \<Blank Bank\>, skip replace
-* Click the replace button on the Amiibo preview
-* Select the desired Amiibo from the list
+* Click the replace button on the amiibo™ preview
+* Select the desired amiibo™ from the list
 * Scan the N2 Elite to write
 
-## Wiping Amiibo from bank
+## Wiping amiibo™ from bank
 * Scan the N2 Elite to open the specialized browser
 * Select the bank to wipe
-* Click the delete button on the Amiibo preview
+* Click the delete button on the amiibo™ preview
 * Scan the N2 Elite to commit changes
 
 ## Setting the bank count
@@ -52,12 +52,12 @@ This section will only cover features special to the N2 Elite hardware. See [Ins
 * Click the "Write Bank Count to N2 Elite" button
 * Scan the N2 Elite to commit changes
 
-## Writing Amiibo to all banks
+## Writing amiibo™ to all banks
 * Open the sliding menu at the bottom
 * OPTIONAL: Select a new bank count with picker
     * Sets active bank to 1 when outside count
 * Click the "Write X Banks to N2 Elite" button
-* Select the desired Amiibo from the list
+* Select the desired amiibo™ from the list
     * Click a second time to remove from list
 * Follow the prompts and scan the N2 Elite
 * Wait for writing to finish (may take a while

@@ -4,16 +4,16 @@ __Using third-party applications with Power Tags may damage your Power Tag or Po
 __We take no responsibility for any damage__
 ***
 
-New versions of TagMo (version 2.6+) support using Datel "Power Tag" tokens as rewritable NFC tokens. This allows you use the same tag as entirely different Amiibo by overwriting the existing data.
+New versions of TagMo (version 2.6+) support using Datel "Power Tag" tokens as rewritable NFC tokens. This allows you use the same tag as entirely different amiibo™ by overwriting the existing data.
 
-Only Power Tag tokens are needed for use with TagMo. A PowerSaves USB reader / writer is not required for Amiibo, but is necessary to reset Power Tags previously used with PowerSaves.
+Only Power Tag tokens are needed for use with TagMo. A PowerSaves USB reader / writer is not required for amiibo™, but is necessary to reset Power Tags previously used with PowerSaves.
 
 This section will only cover features special to the Power Tag hardware. See [Instructions](https://github.com/HiddenRamblings/TagMo/wiki/Instructions)
 
 ## Setup
 ### New Power Tag
 * Enable Power Tag support in TagMo settings
-* Select or scan the desired tag to open the Amiibo preview
+* Select or scan the desired tag to open the amiibo™ preview
 * Use the Ammibo functions, as you would with any NTAG-215
 
 ### Used Power Tag
