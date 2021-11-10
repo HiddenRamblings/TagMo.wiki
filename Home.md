@@ -5,7 +5,7 @@ TagMo is an Android app for cloning amiibo™ to blank NTAG215 NFC tags, Power T
 It was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/threads/diy-amiibo-cards.406978/)" thread and all the collaboration that took place in it.
 
 # Features
-* Write dumped legitimate amiibo™ to an NTAG215 tag in a way that WiiU / 3DS / Switch devices will recognize as amiibo™.
+* Write backups of legitimate amiibo™ to an NTAG215 tag in a way that WiiU / 3DS / Switch devices will recognize as amiibo™.
 * Save data from a tag to a file and restore it to the same or different amiibo™ / clone of the same character / game / series.
 * Beta feature: Edit some parameters of SSB amiibo™ (change special effects, stats, etc.) and other specialized data.
 
@@ -46,3 +46,5 @@ This app is a result of work by many others. Thanks go out to (In alphabetical o
 * Supercool330 - Encryption algorithm help
 * Others who preferred to remain anonymous
 * Many more who helped in testing
+
+*TagMo is not affiliated, associated, authorized, endorsed by, or in any way officially connected with Nintendo. No  amiibo™ or digital representations of amiibo™ are included in this project. Binaries created with this project are not intended for sale or distribution. This project is for educational and archival purposes only.*
