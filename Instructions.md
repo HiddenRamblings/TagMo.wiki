@@ -1,8 +1,10 @@
 ## Generating Blank amiibo™
-* Click the extended menu (three dots) from the main browser
-* Click on the "Build Wumiibo" menu option toward the bottom
+* Click the settings (gear) icon from the main browser
+* Click on "Generate Wumiibo" toward the bottom of the page
 * Click the desired amiibo™ or wait for the bulk download link
-* Wait for the browser to refresh and select newly added items
+* Enable the option to show downloads, if not already enabled
+    * A prompt will appear in the bottom of settings
+* Return to the browser and allow the list to finish refreshing
 
 ## Cloning a Retail amiibo™
 * Install TagMo on the phone and enable NFC, if necessary
@@ -20,7 +22,7 @@
 * Click the pink NFC icon in the bottom right of the main browser
 * Scan the amiibo™ and wait for the preview window to appear
 * Click "Save" and follow the prompts to input a name and save
-* Bin files are saved to "TagMo Backups" in the browser folder
+* Bin files are saved to the public external Download(s) folder
 
 ## Sharing amiibo™ via QR-codes
 * Loading and Creating QR codes requires [this app](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en_GB)
