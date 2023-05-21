@@ -30,6 +30,8 @@ TagMo was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/
 * Perform the action that caused a crash or bug
 * Click the extended (3 dot) menu in the browser
 * Click the "Report Problem" item from the menu
+* Logs are automatically copied to the clipboard
+* TagMo will attempt to open a new issue report
 
 ### Logcat (crashes instantly)
 
