@@ -9,8 +9,6 @@ TagMo was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/
 
 ## [Instructions](https://tagmo.gitlab.io/)
 
-## [/r/tagmo](https://www.reddit.com/r/tagmo/)
-
 ## Reporting Issues
 [https://github.com/HiddenRamblings/TagMo/issues](https://github.com/HiddenRamblings/TagMo/issues)
 
