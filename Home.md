@@ -17,7 +17,7 @@ TagMo was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/
 
 * Please allow 12 - 24 hours for new features before reporting them.
    * The exception is a fatal issue (TagMo becomes unusable).
-* Include a logcat with any crash (Extended menu -> Report Problem)
+* Include a logcat with any issue (Extended menu -> Report Problem)
    * Error reports without a log will be closed within 48 hours.
 * If you have a suggestion, include enough detail to understand it.
    * Not all suggestions are implemented and demands are ignored.
