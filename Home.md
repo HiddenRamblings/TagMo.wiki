@@ -22,7 +22,7 @@ TagMo was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/
 * If you have a suggestion, include enough detail to understand it.
    * Not all suggestions are implemented and demands are ignored.
 * Multiple reports for open issues will be closed without warning.
-   * If a previous issue was closed, it can be reopened for new posts.
+   * If a previous issue was closed, it can be opened for new posts.
 
 ### Logcat (without a crash)
 
