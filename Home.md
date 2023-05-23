@@ -9,6 +9,12 @@ TagMo was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/
 
 ## [Instructions](https://tagmo.gitlab.io/)
 
+## Important Facts
+
+* You can't erase an amiibo from an NFC tag  
+* You can's change the amiibo on an NFC tag  
+* You can't use a phone to emulate NFC tags  
+
 ## Reporting Issues
 [https://github.com/HiddenRamblings/TagMo/issues](https://github.com/HiddenRamblings/TagMo/issues)
 
