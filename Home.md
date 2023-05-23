@@ -15,7 +15,6 @@ TagMo was created as a result of the "[DIY amiibo™ cards](https://gbatemp.net/
 *There is a 48 - 96 hour **minimum** delay for review from Google Play.*  
 *Issues resolved the same day may not appear fixed for up to 5 days.*
 
-* Crashes are always given priority over other issues, even on [reddit](https://www.reddit.com/r/tagmo).
 * Please allow 12 - 24 hours after a feature before reporting on it.
    * The exception is a fatal issue (TagMo becomes unusable).
 * Include a logcat with any crash (Extended menu -> Report Problem)
